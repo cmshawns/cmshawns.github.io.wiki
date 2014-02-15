@@ -3,7 +3,7 @@
 I use [tiny.cc](http://tiny.cc) for my URL shortener whenever possible. Why? [Because](http://tiny.cc/help):
 
 1. It's free - with all the same statistics, bookmarklet, etc. the other services offer.
-2. They allow you to edit the link destination, or even delete the short link entirely.
+2. **They allow you to edit the link destination, or even delete the short link entirely.**
 3. They have an [open API](http://tiny.cc/api-docs).
 4. You can create [QR Codes for your links](http://tiny.cc/qrcodes).
 
