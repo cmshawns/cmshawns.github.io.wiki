@@ -9,6 +9,18 @@ I use [tiny.cc](http://tiny.cc) for my URL shortener whenever possible. Why? [Be
 
 ## Short dictionary URLs
 
+### Using The Free Dictionary
+
+Co-worker [@jonathanwindle](https://github.com/jonathanwindle) clued me in to [The Free Dictionary](http://www.thefreedictionary.com/)'s short URL:
+
+`http://tfd.com/` _word_
+
+So, linking to the definition of _colloquially_ looks like this:
+
+`http://tfd.com/colloquially`
+
+### Using DuckDuckGo (alternate)
+
 To create a short URL for linking to a word's definition, use the [short URL](https://duck.co/help/company/short-domain) for [DuckDuckGo](https://duckduckgo.com/) and their [Bang](https://duckduckgo.com/bang.html) syntax together:
 
 `http://ddg.gg/?q=` _word_ `+!di`
