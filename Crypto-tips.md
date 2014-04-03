@@ -41,6 +41,6 @@ $ rm (revocationfile).sig
 # Re-assemble
 $ cat 0000* > fixedkey.gpg
 
-$ gpg --expert --delete-key (therevokedkey)
+$ gpg --expert --delete-key therevokedkey
 $ gpg --import fixedkey.gpg
 ```
