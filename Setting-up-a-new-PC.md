@@ -2,7 +2,7 @@
 
 ### Use [Chocolatey](https://chocolatey.org) to install core apps
 
-```batch
+```bat
 cinst sysinternals gow conemu flashplayeractivex flashplayerplugin javaruntime 7zip 7zip.commandline putty PartitionAssistant winscp ccleaner ransack poweriso speccy vlc notepadplusplus notepad2-mod FileTypesMan paint.net LinkShellExtension
 ```
 
@@ -28,3 +28,10 @@ cinst avgantivirusfree
 + [WinMTR](http://winmtr.net/)
 + [DigestIT 2004](http://www.colonywest.us/digestit/)
 
+### Install Dev Tools
+
+Using Chocolatey:
+
+```bat
+cinst linqpad4 winmerge NuGet.CommandLine ScriptCS git gitextensions poshgit expresso java.jdk StarUML markdownpad2 fiddler4 queryexplus xmlstarlet HeidiSQL pandoc pandocpdf logparser logparser.lizardgui GitScc Pencil
+```
