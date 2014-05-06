@@ -20,9 +20,11 @@ cinst avgantivirusfree
 
 ### Additional core utilities
 
-+ Firefox
-+ Google Chrome
-+ AxCrypt (if file shredding is the only feature you're interested in, this is not needed if `avgantivirusfree` was installed)
-+ Nirsoft's MyUninstaller
-+ WinMTR
++ [Firefox](http://getfirefox.com)
++ Google [Chrome](https://www.google.com/chrome/browser/)
++ [Foxit Reader](http://www.foxitsoftware.com/Secure_PDF_Reader/)
++ [AxCrypt](http://www.axantum.com/axcrypt/) (if file shredding is the only feature you're interested in, this is not needed if `avgantivirusfree` was installed)
++ Nirsoft's [MyUninstaller](http://www.nirsoft.net/utils/myuninst.html)
++ [WinMTR](http://winmtr.net/)
++ [DigestIT 2004](http://www.colonywest.us/digestit/)
 
