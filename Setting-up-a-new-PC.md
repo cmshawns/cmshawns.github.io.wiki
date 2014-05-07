@@ -32,6 +32,12 @@ cinst avgantivirusfree
 
 Using Chocolatey:
 
-```bat
-cinst linqpad4 winmerge NuGet.CommandLine ScriptCS git gitextensions poshgit expresso java.jdk StarUML markdownpad2 fiddler4 queryexplus xmlstarlet HeidiSQL pandoc pandocpdf logparser logparser.lizardgui GitScc Pencil
 ```
+cinst linqpad4 winmerge NuGet.CommandLine ScriptCS git gitextensions poshgit expresso StarUML markdownpad2 fiddler4 queryexplus xmlstarlet HeidiSQL pandoc pandocpdf logparser logparser.lizardgui GitScc Pencil
+
+baretail err HxD IcoFx prototyper sqlcop SQLSentryPlanExplorer
+```
+
+### Additional dev installs
+
++ JDK
