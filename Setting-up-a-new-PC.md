@@ -33,9 +33,7 @@ cinst avgantivirusfree
 Using Chocolatey:
 
 ```
-cinst linqpad4 winmerge NuGet.CommandLine ScriptCS git gitextensions poshgit expresso StarUML markdownpad2 fiddler4 queryexplus xmlstarlet HeidiSQL pandoc pandocpdf logparser logparser.lizardgui GitScc Pencil
-
-baretail err HxD IcoFx prototyper sqlcop SQLSentryPlanExplorer
+cinst linqpad4 winmerge NuGet.CommandLine ScriptCS git gitextensions poshgit expresso StarUML markdownpad2 fiddler4 queryexplus xmlstarlet HeidiSQL pandoc pandocpdf logparser logparser.lizardgui GitScc Pencil mingw baretail err HxD prototyper SQLSentryPlanExplorer
 ```
 
 ### Additional dev installs
