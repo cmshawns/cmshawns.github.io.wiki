@@ -2,13 +2,13 @@
 
 ### Use [Chocolatey](https://chocolatey.org) to install core apps
 
-```bat
-cinst sysinternals gow conemu flashplayeractivex flashplayerplugin javaruntime 7zip 7zip.commandline putty PartitionAssistant winscp ccleaner ransack poweriso speccy vlc notepadplusplus notepad2-mod FileTypesMan paint.net LinkShellExtension
+```
+cinst sysinternals gow conemu flashplayeractivex flashplayerplugin javaruntime 7zip 7zip.commandline putty PartitionAssistant winscp ccleaner ransack poweriso speccy vlc notepadplusplus notepad2-mod FileTypesMan paint.net LinkShellExtension PureTextPlus
 ```
 
 To install virus protection:
 
-```cmd
+```
 cinst microsoftsecurityessentials
 ```
 
