@@ -38,4 +38,4 @@ cinst linqpad4 winmerge NuGet.CommandLine ScriptCS git gitextensions poshgit exp
 
 ### Additional dev installs
 
-+ JDK
++ [Java 7 Development Kit (JDK)](http://www.oracle.com/technetwork/java/javase/downloads/index.html)
