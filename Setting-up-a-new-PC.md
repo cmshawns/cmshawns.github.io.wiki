@@ -39,3 +39,4 @@ cinst linqpad4 winmerge NuGet.CommandLine ScriptCS git gitextensions poshgit exp
 ### Additional dev installs
 
 + [Java 7 Development Kit (JDK)](http://www.oracle.com/technetwork/java/javase/downloads/index.html)
++ [Windows SDK](http://www.microsoft.com/downloads/details.aspx?FamilyID=c17ba869-9671-4330-a63e-1fd44e0e2505&displaylang=en) for Windows 7 ([ISO](http://www.microsoft.com/downloads/details.aspx?familyid=71DEB800-C591-4F97-A900-BEA146E4FAE1&displaylang=en)) - you shouldn't need this if you've installed Visual Studio
