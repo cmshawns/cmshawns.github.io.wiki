@@ -1,6 +1,12 @@
 ## Response JSON
 
+Arrays are returned differently than single entities. In both cases the `odata.metadata` property is added, which provides a link describing the entity type(s). Arrays of entities are then returned embedded in a `value` property, which single object properties are left as-is at the root of the schema.
+
+The following examples were taken from the [demo oData V3 service](http://www.odata.org/odata-services/#v3):
+
 ### Array of entities
+
+Requesting `.../OData.svc/Suppliers` returns JSON in the following format:
 
 ```json
 {
@@ -19,6 +25,8 @@
 ```
 
 ### Single entity
+
+Requesting `.../OData.svc/Suppliers(1)` returns JSON in the following format:
 
 ```json
 {
