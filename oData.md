@@ -36,3 +36,7 @@ Requesting `.../OData.svc/Suppliers(1)` returns JSON in the following format:
 	"Address": { ... },
 }
 ```
+
+### References
+
++ [Open Data Protocol by Example](http://msdn.microsoft.com/en-us/library/ff478141.aspx) (MSDN)
