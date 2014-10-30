@@ -20,9 +20,14 @@ cinst avgantivirusfree
 
 ### Additional core utilities
 
+The following applications are available via Chocolatey, but have their own update mechanisms, which should install updates faster than your manually schedule of using Chocolatey to install updates.
+
 + [Firefox](http://getfirefox.com)
 + Google [Chrome](https://www.google.com/chrome/browser/)
 + [Foxit Reader](http://www.foxitsoftware.com/Secure_PDF_Reader/)
+
+The following software does not yet have a Chocolatey package available:
+
 + [AxCrypt](http://www.axantum.com/axcrypt/) (if file shredding is the only feature you're interested in, this is not needed if `avgantivirusfree` was installed)
 + Nirsoft's [MyUninstaller](http://www.nirsoft.net/utils/myuninst.html)
 + [WinMTR](http://winmtr.net/)
