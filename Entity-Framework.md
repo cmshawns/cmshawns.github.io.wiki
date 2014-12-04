@@ -40,6 +40,8 @@ Database.SetInitializer(new MigrateDatabaseToLatestVersion<DbContext, Configurat
 
 where _DbContext_ is your data context and _Configuration_ is the `Configuration` class generated during the creation of the first migration.
 
-**Reference:**
+**References:**
 
 * [Automatically Upgrading on Application Startup (MigrateDatabaseToLatestVersion Initializer)](http://msdn.microsoft.com/en-us/data/jj591621#initializer)
+* [How to update-database Programmatically in EntityFramework Codefirst?](http://stackoverflow.com/q/13342516/1058872)
+* [Automatic Code First Migrations](http://msdn.microsoft.com/en-us/data/JJ554735.aspx)
