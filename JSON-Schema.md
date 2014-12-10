@@ -13,7 +13,7 @@
     * Java <=> Json Schema
     * etc.
 * [JSON Validate](http://jsonvalidate.com/) - can provide schema, content and/or references for input.
-* [JSON Schema.net](http://jsonschema.net/) - validates JSON or JSON Schema, with form-based editing for blocks of JSON.
+* [JSON Schema.net](http://jsonschema.net/) - validates JSON or JSON Schema, with form-based editing for blocks of JSON. Will also generate a Schema from JSON data.
 * [JSON Editor](http://braincast.nl/samples/jsoneditor/) - (I haven't used this one yet, but it purports to provide a GUI-ish interface for editing JSON.)
 
 ### Visual Studio
