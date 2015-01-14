@@ -2,6 +2,24 @@
 * _[Understanding JSON Schema](https://spacetelescope.github.io/understanding-json-schema/index.html)_ is a very useful online book for getting started.
 * The Jasonary project also has some [useful documentation](http://jsonary.com/documentation/json-schema/).
 
+## Tips
+
+### `Datetime` values
+
+JSON Schema does not support a `Datetime` type directly. Instead, specify a `string` type with the `format` attribute:
+
+```json
+{
+    "type": "object",
+    "properties": {
+        "StartDate": {
+            "type": "string",
+            "format": "date-time"
+        }
+    }
+}
+```
+
 ## Tools
 
 ### Online
