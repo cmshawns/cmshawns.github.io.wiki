@@ -6,6 +6,10 @@
 cinst sysinternals gow conemu flashplayeractivex flashplayerplugin javaruntime 7zip 7zip.commandline putty PartitionAssistant winscp ccleaner ransack poweriso speccy vlc notepadplusplus notepad2-mod FileTypesMan paint.net LinkShellExtension PureTextPlus
 ```
 
+After install:
+
+* Run `LinkShellExtension` config
+
 To install virus protection:
 
 ```
@@ -38,7 +42,7 @@ The following software does not yet have a Chocolatey package available:
 Using Chocolatey:
 
 ```
-cinst linqpad4 winmerge NuGet.CommandLine ScriptCS git gitextensions poshgit expresso StarUML markdownpad2 fiddler4 queryexplus xmlstarlet HeidiSQL pandoc pandocpdf logparser logparser.lizardgui GitScc Pencil mingw baretail err HxD prototyper SQLSentryPlanExplorer
+cinst linqpad4 winmerge NuGet.CommandLine ScriptCS git poshgit expresso StarUML fiddler4 queryexplus xmlstarlet HeidiSQL pandoc pandocpdf logparser logparser.lizardgui Pencil mingw baretail err HxD prototyper SQLSentryPlanExplorer dotPeek SourceTree
 ```
 
 ### Additional dev installs
