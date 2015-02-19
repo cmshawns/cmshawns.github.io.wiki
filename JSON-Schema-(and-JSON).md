@@ -50,4 +50,5 @@ Visual Studio 2013 includes support for JSON editing, including JSON Schema, as 
 ### Other
 
 * [JSLint plugin for Notepad++](http://sourceforge.net/projects/jslintnpp/) - should also be available via the [Plugin Manager](http://npppluginmgr.sourceforge.net/), which is typically installed by default.
-* [jq](https://stedolan.github.io/jq/) _is a lightweight and flexible command-line JSON processor._ I can be used to query and transform JSON.
+* [jq](https://stedolan.github.io/jq/) _is a lightweight and flexible command-line JSON processor._ It can be used to query and transform JSON.
+* [JSON Web Token (JWT)](http://jwt.io/) - _a compact URL-safe means of representing claims to be transferred between two parties_.
