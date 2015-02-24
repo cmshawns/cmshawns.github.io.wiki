@@ -47,6 +47,7 @@ cinst linqpad4 winmerge NuGet.CommandLine ScriptCS git poshgit expresso StarUML 
 
 ### Additional dev installs
 
++ [CuteMarkEd](http://cloose.github.io/CuteMarkEd/) - my favorite [markdown](http://daringfireball.net/projects/markdown/) editor.
 + WinMerge plugins
     + [xdocdiff](http://freemind.s57.xrea.com/xdocdiffPlugin/en/index.html) adds support for comparing MS Office documents.
 + [Java 7 Development Kit (JDK)](http://www.oracle.com/technetwork/java/javase/downloads/index.html)
