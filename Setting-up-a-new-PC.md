@@ -42,8 +42,21 @@ The following software does not yet have a Chocolatey package available:
 Using Chocolatey:
 
 ```
-cinst linqpad4 winmerge NuGet.CommandLine ScriptCS git poshgit expresso StarUML fiddler4 queryexplus xmlstarlet HeidiSQL pandoc pandocpdf logparser logparser.lizardgui Pencil mingw baretail err HxD prototyper SQLSentryPlanExplorer dotPeek SourceTree
+cinst linqpad4 winmerge NuGet.CommandLine ScriptCS git poshgit expresso StarUML fiddler4 queryexplus xmlstarlet HeidiSQL pandoc pandocpdf logparser logparser.lizardgui Pencil mingw baretail err HxD prototyper SQLSentryPlanExplorer dotPeek SourceTree NugetPackageExplorer
 ```
+
+Includes the following:
+
+* LINQpad, dotPeek and ScriptCS
+* WinMerge
+* NuGet command-line and [Package Explorer](https://npe.codeplex.com)
+* mingw, git, poshgit and SourceTree
+* Fiddler
+* HeidiSQL, queryexplus and SQL Sentry
+* baretail, logparser and LizardGUI
+* Pencil, StarUML and prototyper
+* err
+* HxD
 
 ### Additional dev installs
 
