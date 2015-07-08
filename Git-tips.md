@@ -9,3 +9,5 @@ This is a great whiteboard overview of git repositories, basic commands and serv
 ## Other useful stuff
 
 * ***[Deleting files from git history](http://squiggle.city/~brennen/workings-book/#Thursday-January-22-deleting-files-from-git-history)*** by [brennen](http://squiggle.city/~brennen/)
+
+* Atlassian's [Getting Git Right](https://www.atlassian.com/git/) - tutorials, training, etc.
