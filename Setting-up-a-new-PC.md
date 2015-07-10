@@ -68,4 +68,5 @@ Includes the following:
 
 ### Windows Server (as a workstation)
 
-1. [Install Desktop Experience On Windows Server 2012](http://blogs.technet.com/b/rmilne/archive/2013/07/11/install-desktop-experience-on-windows-server-2012.aspx)
+1. Enable _Windows Desktop Search_ (for Outlook, etc.) - **Server Manager -> Features -> Windows Search**
+2. [Install Desktop Experience On Windows Server 2012](http://blogs.technet.com/b/rmilne/archive/2013/07/11/install-desktop-experience-on-windows-server-2012.aspx)
