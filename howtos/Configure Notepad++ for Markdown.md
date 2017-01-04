@@ -9,8 +9,8 @@ These instructions are adapted from [this article](https://www.dropbox.com/s/vki
 1.  Install the [PreviewHTML](http://fossil.2of4.net/npp_preview/home) plugin **from the web site** - Plugin Manager has an old version.
 2.  Install `pandoc` for converting from Markdown to HTML. I recommend [using Chocolatey](https://chocolatey.org/packages/pandoc)
 3.  Configure PreviewHTML
-    1.	_Plugins_ -> _Preview HTML_ -> _Edit filter definitions_ (this opens `Filters.samples.ini`)
-    2.	Add the following section, then _Save As_ `Filters.ini`:
+    1.  _Plugins_ -> _Preview HTML_ -> _Edit filter definitions_ (this opens `Filters.samples.ini`)
+    2.  Add the following section, then _Save As_ `Filters.ini`:
 
 ```ini
 [Markdown]
